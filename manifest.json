@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "小说阅读助手 - 快捷键翻页",
+  "version": "1.0.0",
+  "description": "按右方向键自动点击页面中的下一页或下一章按钮",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
+
